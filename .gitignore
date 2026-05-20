@@ -1,0 +1,82 @@
+# --- локальные инструкции для ассистента ---
+AGENTS.md
+.claude/
+.cursor/
+
+# --- данные и артефакты ---
+data/raw/
+data/processed/
+experiments/artifacts/
+app/model.onnx
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# --- виртуальные окружения ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- uv ---
+.uv/
+# uv.lock коммитим — он пинит все 178 пакетов под seed-репродуцируемость.
+
+# --- jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# --- pytest / coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# --- mypy / ruff / линтеры ---
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.pyre/
+
+# --- IDE / редакторы ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- ML-логи и чекпоинты ---
+*.pt
+*.pth
+*.ckpt
+wandb/
+mlruns/
+runs/
+lightning_logs/
+tb_logs/
+
+# --- временные файлы ---
+*.log
+*.tmp
+*.bak
